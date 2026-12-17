@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title></title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PARTIE A : En-tête (Navbar) avec Flexbox -->
+  <header id="accueil">
+    <div class="logo">
+      <img src="images/logo.png" alt="Logo AtlasVoyage">
+      <span>Bean Bloom</span>
+    </div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#services">Services</a>
+      <a href="#galerie">Destinations</a>
+      <a href="#promo">Offre</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- PARTIE A : Bannière principale "Hero" (Image + Dégradé + Flexbox) -->
+    <section class="hero">
+      <h1>Explorez le monde autrement</h1>
+      <p>Des circuits sur mesure, des séjours inoubliables et un accompagnement 24h/24.</p>
+      <a href="#services" class="bouton">Découvrir nos offres</a>
+    </section>
+
+    <!-- PARTIE B : Section Services en 3 colonnes avec CSS Grid -->
+    <section id="services" class="services">
+      <h2>Nos Services</h2>
+
+      <div class="grille">
+        <article class="carte">
+          <h3>Circuits Guidés</h3>
+          <p>Partez à la découverte des plus beaux paysages accompagnés par nos guides locaux certifiés.</p>
+          <a href="#promo">En savoir plus &rarr;</a>
+        </article>
+
+        <article class="carte">
+          <h3>Séjours Tout Inclus</h3>
+          <p>Hôtels sélectionnés, transferts et activités organisées pour voyager l'esprit léger.</p>
+          <a href="#promo">En savoir plus &rarr;</a>
+        </article>
+
+        <article class="carte">
+          <h3>Assistance 24h/24</h3>
+          <p>Une équipe dédiée disponible à tout moment avant, pendant et après votre voyage.</p>
+          <a href="#promo">En savoir plus &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- BONUS PARTIE B : Galerie de 6 photos en grille (3 colonnes) + opacity au survol -->
+    <section id="galerie" class="galerie-section">
+      <h2>Nos Destinations Phares</h2>
+
+      <div class="grille-galerie">
+        <img src="images/galerie-1.jpg" alt="Destination 1 - Mer et montagne">
+        <img src="images/galerie-2.jpg" alt="Destination 2 - Lagune turquoise">
+        <img src="images/galerie-3.jpg" alt="Destination 3 - Coucher de soleil désert">
+        <img src="images/galerie-4.jpg" alt="Destination 4 - Horizon crépuscule">
+        <img src="images/galerie-5.jpg" alt="Destination 5 - Escapade côtière">
+        <img src="images/galerie-6.jpg" alt="Destination 6 - Panorama alpin">
+      </div>
+    </section>
+
+    <!-- PARTIE B : Section Bannière Promo avec dégradé linéaire -->
+    <section id="promo" class="banniere-promo">
+      <h2>Offre Spéciale Été : -25% sur votre première réservation</h2>
+      <p>Réservez dès maintenant et profitez d'une réduction exclusive sur toutes nos destinations.</p>
+      <a href="#contact" class="bouton">Réserver maintenant</a>
+    </section>
+  </main>
+
+  <!-- PARTIE B : Pied de page avec Flexbox -->
+  <footer id="contact">
+    <p>&copy; 2026 AtlasVoyage. Tous droits réservés.</p>
+    <div class="liens-footer">
+      <a href="mailto:contact@atlasvoyage.ma">contact@atlasvoyage.ma</a>
+      <a href="tel:+212600000000">+212 6 00 00 00 00</a>
+    </div>
+  </footer>
+
+</body>
+</html>

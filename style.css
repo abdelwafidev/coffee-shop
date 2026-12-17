@@ -1,0 +1,256 @@
+/* Réinitialisation de base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #3E2723; /* Espresso foncé */
+  background-color: #FAF6F0; /* Crème léger */
+  line-height: 1.6;
+}
+
+/* =========================================
+   PARTIE A : BARRE DE NAVIGATION (FLEXBOX)
+   ========================================= */
+header {
+  background-color: #2C1A12; /* Café noir / Espresso */
+  color: #FAF6F0;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #D7B49E; /* Latte doré */
+}
+
+.logo img {
+  width: 38px;
+  height: 38px;
+  filter: brightness(0) invert(0.85) sepia(0.2);
+}
+
+nav {
+  display: flex;
+  gap: 25px;
+}
+
+nav a {
+  color: #FAF6F0;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #C68B59; /* Caramel */
+}
+
+/* =========================================
+   PARTIE A : SECTION HERO (IMAGE + DÉGRADÉ)
+   ========================================= */
+.hero {
+  min-height: 90vh;
+  /* Superposition : dégradé café transparent au-dessus de l'image */
+  background-image:
+    linear-gradient(rgba(44, 26, 18, 0.65), rgba(44, 26, 18, 0.65)),
+    url('https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=1600&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* BONUS Partie A : effet parallaxe au défilement */
+  background-attachment: fixed;
+
+  /* Centrage vertical et horizontal avec Flexbox */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #FAF6F0;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 46px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 20px;
+  max-width: 650px;
+  margin-bottom: 30px;
+  color: #EFEBE9;
+}
+
+/* Bouton principal avec ombre et transition */
+a.bouton {
+  display: inline-block;
+  background-color: #C68B59; /* Caramel */
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 14px 30px;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  transition: 0.3s;
+}
+
+a.bouton:hover {
+  background-color: #A66E38; /* Caramel foncé */
+  opacity: 0.95;
+}
+
+/* =========================================
+   PARTIE B : SECTION SERVICES (CSS GRID)
+   ========================================= */
+.services {
+  padding: 60px 40px;
+  background-color: #F3E9DC; /* Beige latte */
+}
+
+.services h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #2C1A12;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.carte {
+  background-color: #FFFFFF;
+  padding: 28px;
+  border-radius: 8px;
+  border-top: 4px solid #8D5B4C; /* Bordure mocha */
+  box-shadow: 2px 4px 12px rgba(44, 26, 18, 0.08);
+  transition: 0.3s;
+}
+
+.carte:hover {
+  box-shadow: 4px 10px 22px rgba(44, 26, 18, 0.18);
+  transform: translateY(-4px);
+}
+
+.carte h3 {
+  font-size: 21px;
+  margin-bottom: 12px;
+  color: #3E2723;
+}
+
+.carte p {
+  color: #6D4C41; /* Marron doux */
+  margin-bottom: 18px;
+}
+
+.carte a {
+  color: #C68B59;
+  font-weight: bold;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.carte a:hover {
+  color: #8D5B4C;
+}
+
+/* =========================================
+   BONUS PARTIE B : GALERIE 6 PHOTOS (GRID)
+   ========================================= */
+.galerie-section {
+  padding: 60px 40px;
+  background-color: #FAF6F0;
+}
+
+.galerie-section h2 {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 35px;
+  color: #2C1A12;
+}
+
+.grille-galerie {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.grille-galerie img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 8px;
+  opacity: 0.85;
+  box-shadow: 0 3px 10px rgba(44, 26, 18, 0.15);
+  transition: 0.3s;
+}
+
+.grille-galerie img:hover {
+  opacity: 1;
+  transform: scale(1.02);
+}
+
+/* =========================================
+   PARTIE B : BANNIÈRE PROMO (DÉGRADÉ)
+   ========================================= */
+.banniere-promo {
+  background: linear-gradient(to right, #3E2723, #8D5B4C); /* Dégradé Espresso -> Mocha */
+  color: #FAF6F0;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.banniere-promo h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.banniere-promo p {
+  font-size: 18px;
+  margin-bottom: 25px;
+  color: #EFEBE9;
+}
+
+/* =========================================
+   PARTIE B : PIED DE PAGE (FLEXBOX)
+   ========================================= */
+footer {
+  background-color: #1F120C; /* Café torréfié très foncé */
+  color: #D7CCC8;
+  padding: 25px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.liens-footer {
+  display: flex;
+  gap: 20px;
+}
+
+.liens-footer a {
+  color: #D7CCC8;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.liens-footer a:hover {
+  color: #C68B59;
+}
